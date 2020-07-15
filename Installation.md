@@ -1,4 +1,4 @@
-Welcome to the totem-maltego wiki installation!
+Welcome to the  nqntnqnqmb-maltego wiki installation!
 ## 💡 Prerequisite
 [Python 3](https://www.python.org/downloads/)  
 [nqntnqnqmb](https://github.com/megadose/nqntnqnqmb)
