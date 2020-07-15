@@ -1,0 +1,20 @@
+Welcome to the totem-maltego wiki installation!
+## 💡 Prerequisite
+[Python 3](https://www.python.org/downloads/)  
+[nqntnqnqmb](https://github.com/megadose/nqntnqnqmb)
+# First step import the custom enties
+![](https://raw.githubusercontent.com/megadose/holehe-maltego/master/installation-image/1.png) 
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/11.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/12.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/13.png)
+# Second install the transforms
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/1.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/2.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/3.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/4.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/5.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/6.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/7.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/8.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/9.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/10.png)
