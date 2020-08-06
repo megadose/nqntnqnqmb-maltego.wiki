@@ -20,9 +20,9 @@ Welcome to the  nqntnqnqmb-maltego wiki installation!
 ![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/9.png)
 ![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/10.png)
 # Third step config config.json
-You just have to put the li_at and JSESSIONID cookies in the config.json file. 
-![](https://raw.githubusercontent.com/megadose/nqntnqnqmb/master/cookies.png)
-If you want to do automatic account rotations, simply add the cookies like this
+You just have to put the li_at and JSESSIONID cookies in the config.json file.   
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb/master/cookies.png)  
+If you want to do automatic account rotations, simply add the cookies like this  
 ```json
 [{
   "li_at": "1st account",
