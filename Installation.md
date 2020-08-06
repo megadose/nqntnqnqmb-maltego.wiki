@@ -19,5 +19,15 @@ Welcome to the  nqntnqnqmb-maltego wiki installation!
 ![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/8.png)
 ![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/9.png)
 ![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/10.png)
+# Third step config config.json
+You just have to put the li_at and JSESSIONID cookies in the config.json file. 
+![](cookies.png)
+![](https://raw.githubusercontent.com/megadose/nqntnqnqmb/master/cookies.png)
+```json
+[{
+  "li_at": "1st account",
+  "JSESSIONID": "1st account"
+}]
+```
 # Enjoy
 ![](https://raw.githubusercontent.com/megadose/nqntnqnqmb-maltego/master/pictures/demo.gif)
